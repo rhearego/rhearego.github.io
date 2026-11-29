@@ -1,1 +1,201 @@
-Hi, im Rhea, a Business analytics graduate.
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2b">
+  <meta name="description" content="Rhea Rego — Business Analytics graduate and operations professional. Explore my skills, experience and projects.">
+  <title>Rhea Rego | Business Analytics & Data</title>
+  <style>
+    :root { color-scheme: light; --ink:#101d2b; --muted:#64717d; --paper:#f7f8f5; --white:#fff; --line:#e0e8e4; --teal:#0c907c; --lime:#c9f26f; --dark:#0e1d2b; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--paper); }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid #2ccaaa; outline-offset:4px; }
+    .wrap { width:min(1140px,calc(100% - 44px)); margin:auto; }
+    .eyebrow { font-size:.78rem; font-weight:750; letter-spacing:.18em; text-transform:uppercase; }
+    .nav { position:relative; z-index:2; background:var(--dark); border-bottom:1px solid rgba(255,255,255,.13); }
+    .nav-inner { min-height:80px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { text-decoration:none; display:flex; align-items:center; gap:11px; font-size:1.1rem; color:white; font-weight:750; letter-spacing:.01em; }
+    .brand-icon { display:grid; place-items:center; width:39px; height:39px; background:var(--lime); color:var(--dark); border-radius:12px; font-weight:850; }
+    .nav-links { display:flex; gap:27px; flex-wrap:wrap; }
+    .nav-links a { color:#cfdbda; text-decoration:none; font-size:.9rem; font-weight:600; transition:color .2s; }
+    .nav-links a:hover { color:var(--lime); }
+    .hero { position:relative; overflow:hidden; color:white; background: radial-gradient(circle at 84% 11%,rgba(49,168,148,.23),transparent 33%),linear-gradient(130deg,#0e1d2b,#142e39); }
+    .hero::after { content:""; width:430px; height:430px; position:absolute; right:-190px; bottom:-255px; border:1px solid rgba(201,242,111,.26); border-radius:50%; box-shadow:0 0 0 65px rgba(201,242,111,.025),0 0 0 130px rgba(201,242,111,.025); pointer-events:none; }
+    .hero-grid { min-height:620px; padding:90px 0 100px; display:grid; grid-template-columns:1.25fr .75fr; align-items:center; gap:8%; }
+    .hero .eyebrow { color:var(--lime); margin-bottom:20px; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { font-size:clamp(3.3rem,7.8vw,6.9rem); line-height:.97; font-weight:800; letter-spacing:-.075em; margin-bottom:28px; }
+    h1 span { color:var(--lime); }
+    .hero-title { font-size:clamp(1.3rem,2.5vw,1.95rem); line-height:1.33; letter-spacing:-.035em; max-width:680px; margin-bottom:17px; font-weight:640; }
+    .hero-body { color:#bacecf; font-size:1.03rem; max-width:560px; margin-bottom:32px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .button { display:inline-flex; min-height:47px; align-items:center; justify-content:center; padding:11px 20px; text-decoration:none; font-size:.94rem; font-weight:750; border-radius:10px; transition:transform .2s,background .2s; }
+    .button:hover { transform:translateY(-2px); }
+    .button-primary { background:var(--lime); color:var(--dark); }
+    .button-ghost { border:1px solid #687a81; color:white; }
+    .button-ghost:hover { background:rgba(255,255,255,.08); }
+    .portrait-card { isolation:isolate; position:relative; width:100%; aspect-ratio:4/4.85; max-width:370px; margin:auto; border-radius:24px; padding:16px; border:1px solid rgba(255,255,255,.17); background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.02)); box-shadow:0 24px 65px rgba(0,0,0,.17); transform:rotate(2deg); }
+    .portrait { display:flex; height:100%; border-radius:15px; align-items:center; justify-content:center; position:relative; overflow:hidden; background:linear-gradient(155deg,#386c70,#183d46 55%,#112a36); }
+    .portrait::before { content:""; position:absolute; width:85%; aspect-ratio:1; border:1px solid #83c5b6; border-radius:50%; opacity:.24; box-shadow:0 0 0 40px rgba(173,224,212,.06),0 0 0 80px rgba(173,224,212,.04); }
+    .portrait-initials { color:#d6f9ea; font-size:clamp(6rem,12vw,10rem); font-weight:800; letter-spacing:-.12em; margin-right:.12em; line-height:1; z-index:1; }
+    .portrait-badge { position:absolute; left:-34px; bottom:28px; padding:12px 15px; border-radius:12px; background:var(--lime); color:#162727; font-size:.8rem; letter-spacing:.04em; font-weight:800; box-shadow:0 12px 30px #061d263d; transform:rotate(-4deg); z-index:3; }
+    .intro-strip { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:25px; }
+    .intro-strip span { color:#cfdfdc; font-size:.81rem; padding:6px 11px; border:1px solid #4e696e; border-radius:40px; }
+    section { padding:94px 0; }
+    .section-label { color:var(--teal); margin-bottom:13px; }
+    .section-heading { font-size:clamp(2.2rem,4.5vw,3.5rem); letter-spacing:-.055em; line-height:1.1; margin-bottom:24px; }
+    .section-lead { font-size:1.1rem; line-height:1.75; color:#50616c; max-width:730px; }
+    .about-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:9%; align-items:start; }
+    .about-copy { font-size:1.12rem; color:#3c4a53; }
+    .quote { border-left:4px solid var(--teal); padding:14px 0 14px 22px; color:#203746; font-size:1.5rem; letter-spacing:-.035em; line-height:1.4; font-weight:750; margin-top:30px; }
+    .credentials { margin-top:35px; display:grid; gap:14px; }
+    .credential { border:1px solid var(--line); background:white; border-radius:15px; padding:20px 23px; }
+    .credential strong { display:block; font-size:1.05rem; }
+    .credential small { display:block; font-size:.86rem; color:var(--muted); margin-top:3px; }
+    .skill-section { background:#ebf1ed; }
+    .skill-intro { max-width:750px; margin-bottom:36px; }
+    .skill-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .skill-card { background:white; border:1px solid #dce5e1; border-radius:19px; padding:29px; min-height:250px; }
+    .skill-number { font-weight:800; color:var(--teal); font-size:.82rem; letter-spacing:.1em; }
+    .skill-card h3 { font-size:1.45rem; margin:23px 0 8px; letter-spacing:-.035em; }
+    .skill-card p { color:#586873; font-size:.93rem; margin-bottom:20px; }
+    .tags { display:flex; flex-wrap:wrap; gap:7px; }
+    .tag { font-size:.79rem; font-weight:680; padding:5px 9px; border-radius:7px; color:#25544b; background:#e5f4ed; }
+    .experience-grid { display:grid; grid-template-columns:.67fr 1.33fr; gap:10%; }
+    .timeline { border-left:1px solid #ccd8d3; padding-left:28px; display:grid; gap:32px; }
+    .job { position:relative; }
+    .job::before { content:""; position:absolute; width:12px; height:12px; left:-35px; top:9px; border-radius:100%; background:var(--teal); box-shadow:0 0 0 5px var(--paper); }
+    .job .date { font-size:.81rem; font-weight:800; color:var(--teal); letter-spacing:.04em; margin-bottom:7px; }
+    .job h3 { margin:0 0 3px; font-size:1.3rem; letter-spacing:-.025em; }
+    .job .company { font-weight:700; color:#4e6067; font-size:.92rem; margin-bottom:12px; }
+    .job p { color:#5b6872; margin-bottom:0; }
+    .personality { background:var(--dark); color:white; padding:70px 0; }
+    .personality-inner { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:8%; }
+    .personality h2 { font-size:clamp(2rem,4vw,3rem); line-height:1.17; letter-spacing:-.05em; margin-bottom:0; }
+    .personality h2 em { color:var(--lime); font-style:normal; }
+    .personality p { color:#bed1d1; font-size:1.1rem; margin:0; }
+    .project-section { background:white; }
+    .project-top { display:flex; align-items:end; justify-content:space-between; gap:24px; flex-wrap:wrap; }
+    .project-list { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:30px; }
+    .project-card { min-height:275px; padding:29px; border-radius:18px; background:#f0f4f1; border:1px solid #d9e4de; display:flex; flex-direction:column; justify-content:space-between; }
+    .project-card:nth-child(2) { background:#e8f0ee; }
+    .project-icon { width:47px; height:47px; border-radius:13px; background:#d2e7de; display:grid; place-items:center; color:#16645a; font-weight:800; font-size:1.4rem; }
+    .project-card h3 { font-size:1.4rem; letter-spacing:-.03em; margin-bottom:9px; }
+    .project-card p { color:#5b6a70; font-size:.94rem; margin:0; }
+    .project-note { color:#64727b; font-size:.9rem; margin-top:22px; }
+    footer { padding:28px 0; border-top:1px solid #dfe7e2; background:white; }
+    .footer-inner { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; color:#617178; font-size:.87rem; }
+    .footer-inner a { text-decoration:none; font-weight:750; color:var(--teal); }
+    @media (max-width:860px) { .hero-grid { gap:40px; } .portrait-badge { left:-8px; } .skill-grid { grid-template-columns:1fr 1fr; } .skill-card:last-child { grid-column:1/-1; } .experience-grid { gap:40px; } }
+    @media (max-width:680px) { .wrap { width:min(100% - 36px,500px); } .nav-inner { padding:17px 0; align-items:flex-start; flex-direction:column; gap:13px; } .nav-links { gap:15px; } .nav-links a { font-size:.83rem; } .hero-grid { grid-template-columns:1fr; min-height:auto; padding:58px 0 78px; } h1 { font-size:clamp(3.2rem,13vw,5rem); } .hero-copy { order:1; } .portrait-card { order:2; max-width:280px; margin:20px auto 0; } section { padding:72px 0; } .about-grid,.experience-grid,.personality-inner { grid-template-columns:1fr; gap:20px; } .credentials { margin-top:0; } .skill-grid,.project-list { grid-template-columns:1fr; } .skill-card:last-child { grid-column:auto; } .skill-card { min-height:0; } .personality h2 { margin-bottom:10px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button,.nav-links a { transition:none; } }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Rhea Rego, back to top"><span class="brand-icon">RR</span> Rhea Rego</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Business Analytics · Data · Operations</p>
+          <h1>Rhea<br><span>Rego.</span></h1>
+          <p class="hero-title">I turn data into decisions — and spreadsheets into stories.</p>
+          <p class="hero-body">Business Analytics graduate with a statistics background, a curious mind, and a practical approach to solving real-world problems.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#about">Get to know me</a>
+            <a class="button button-ghost" href="#projects">Explore projects</a>
+          </div>
+          <div class="intro-strip" aria-label="Highlights"><span>MSc Business Analytics</span><span>BSc Statistics</span><span>Cork, Ireland</span></div>
+        </div>
+        <div class="portrait-card">
+          <!-- PHOTO LATER: Replace the div with <img src="rhea-portrait.jpg" alt="Portrait of Rhea Rego" style="width:100%;height:100%;object-fit:cover;border-radius:15px"> and upload that photo beside this index.html file. -->
+          <div class="portrait" aria-label="Decorative initials while a portrait is being chosen"><span class="portrait-initials">RR</span></div>
+          <span class="portrait-badge">HELLO, I'M RHEA</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" aria-labelledby="about-heading">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow section-label">01 / The introduction</p>
+          <h2 class="section-heading" id="about-heading">More than<br>just numbers.</h2>
+          <p class="section-lead">The person behind the dashboards.</p>
+        </div>
+        <div>
+          <p class="about-copy">Hi, I'm Rhea — a Business Analytics graduate from University College Cork with a foundation in Statistics. I enjoy finding the pattern in a problem, asking the right questions, and making complicated information feel clear and useful.</p>
+          <p class="about-copy">My experience in case management has taught me that great analysis is not just about the numbers. It's also about understanding people, documenting the details, and communicating what matters.</p>
+          <div class="quote">Analytical by training.<br>Creative by nature.</div>
+          <div class="credentials">
+            <div class="credential"><strong>MSc Business Analytics</strong><small>University College Cork · 2025</small></div>
+            <div class="credential"><strong>BSc Statistics</strong><small>St. Xavier's College, Mumbai</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skill-section" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap">
+        <p class="eyebrow section-label">02 / My toolkit</p>
+        <h2 class="section-heading" id="skills-heading">A little data. A lot of curiosity.</h2>
+        <p class="section-lead skill-intro">I like work that connects the technical side of a problem with the human side of a decision.</p>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-number">ANALYSE</span><h3>Find the signal.</h3><p>Cleaning, exploring and interpreting data to uncover meaningful patterns.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">R</span><span class="tag">Excel</span></div></article>
+          <article class="skill-card"><span class="skill-number">VISUALISE</span><h3>Tell the story.</h3><p>Turning results into clear visual explanations that people can actually use.</p><div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Data storytelling</span></div></article>
+          <article class="skill-card"><span class="skill-number">SOLVE</span><h3>Make it work.</h3><p>Connecting requirements, processes and analytical thinking to practical improvements.</p><div class="tags"><span class="tag">Forecasting</span><span class="tag">Predictive models</span><span class="tag">Process analysis</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="wrap experience-grid">
+        <div>
+          <p class="eyebrow section-label">03 / The résumé side</p>
+          <h2 class="section-heading" id="experience-heading">Where I've<br>put it to work.</h2>
+          <p class="section-lead">Blending structured thinking with hands-on operational experience.</p>
+        </div>
+        <div class="timeline">
+          <article class="job"><p class="date">2026 – Present</p><h3>Case Management / Back Office Operations</h3><p class="company">Abtran · Cork</p><p>Investigating customer cases, reviewing evidence, maintaining accurate records and balancing detail, quality and deadlines in a fast-paced environment.</p></article>
+          <article class="job"><p class="date">2025 – 2026</p><h3>Customer Service Advisor</h3><p class="company">Abtran · Cork</p><p>Supported customers across service channels, handled complex queries and built a strong foundation in process knowledge and stakeholder communication.</p></article>
+          <article class="job"><p class="date">2024 – 2025</p><h3>Sales Assistant / Interior Consultant</h3><p class="company">Harry Corry · Cork</p><p>Combined product knowledge, customer needs and practical recommendations in a client-facing setting.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="personality" aria-labelledby="personality-heading">
+      <div class="wrap personality-inner">
+        <h2 id="personality-heading">Off the clock,<br>I'm still <em>creating.</em></h2>
+        <p>I'm as comfortable exploring a dataset as I am behind a microphone, playing guitar, painting, or heading out for a run. Creativity and curiosity show up in everything I do.</p>
+      </div>
+    </aside>
+
+    <section class="project-section" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <p class="eyebrow section-label">04 / The work</p>
+        <div class="project-top">
+          <div><h2 class="section-heading" id="projects-heading">Projects & explorations.</h2><p class="section-lead">A space for the problems I've explored and the insights I've found.</p></div>
+          <a class="button button-primary" href="https://github.com/rhearego" target="_blank" rel="noopener noreferrer">My GitHub profile</a>
+        </div>
+        <div class="project-list">
+          <article class="project-card"><div class="project-icon" aria-hidden="true">↗</div><div><h3>Analytics case studies</h3><p>Forecasting, statistical analysis and predictive modelling work from my academic journey. Detailed case studies will be added here.</p></div></article>
+          <article class="project-card"><div class="project-icon" aria-hidden="true">⌁</div><div><h3>Dashboards & data stories</h3><p>Explorations in visualisation and decision-making. Project screenshots and links will be added as the portfolio grows.</p></div></article>
+        </div>
+        <p class="project-note">This portfolio is a work in progress. The project section will grow as I add finished examples and write-ups.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© 2026 Rhea Rego · Built with curiosity.</span><span>Connect on <a href="https://github.com/rhearego" target="_blank" rel="noopener noreferrer">GitHub</a></span></div></footer>
+</body>
+</html>
