@@ -41,6 +41,7 @@
     .portrait { display:flex; height:100%; border-radius:15px; align-items:center; justify-content:center; position:relative; overflow:hidden; background:linear-gradient(155deg,var(--rose),var(--blush) 54%,var(--powder)); }
     .portrait::before { content:""; position:absolute; width:85%; aspect-ratio:1; border:1px solid #974c68; border-radius:50%; opacity:.38; box-shadow:0 0 0 40px rgba(255,255,255,.18),0 0 0 80px rgba(255,255,255,.12); }
     .portrait-initials { color:#743d54; font-size:clamp(6rem,12vw,10rem); font-weight:800; letter-spacing:-.12em; margin-right:.12em; line-height:1; z-index:1; }
+    .portrait-photo { display:block; width:100%; height:100%; object-fit:cover; object-position:center 46%; border-radius:15px; }
     .portrait-badge { position:absolute; left:-34px; bottom:28px; padding:12px 15px; border-radius:12px; background:var(--citron); color:var(--ink); font-size:.8rem; letter-spacing:.04em; font-weight:800; box-shadow:0 12px 30px #5b3a4530; transform:rotate(-4deg); z-index:3; }
     .intro-strip { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:25px; }
     .intro-strip span { color:#485461; background:rgba(255,255,255,.32); font-size:.81rem; padding:6px 11px; border:1px solid #d6bfc7; border-radius:40px; }
@@ -119,8 +120,7 @@
           <div class="intro-strip" aria-label="Highlights"><span>MSc Business Analytics</span><span>BSc Statistics</span><span>Cork, Ireland</span></div>
         </div>
         <div class="portrait-card">
-          <!-- PHOTO LATER: Replace the div with <img src="rhea-portrait.jpg" alt="Portrait of Rhea Rego" style="width:100%;height:100%;object-fit:cover;border-radius:15px"> and upload that photo beside this index.html file. -->
-          <div class="portrait" aria-label="Decorative initials while a portrait is being chosen"><span class="portrait-initials">RR</span></div>
+          <img class="portrait-photo" src="rhea-photo.png" alt="Rhea Rego smiling against a neutral background" width="1086" height="1448" loading="eager">
           <span class="portrait-badge">HELLO, I'M RHEA</span>
         </div>
       </div>
